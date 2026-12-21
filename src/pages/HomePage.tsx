@@ -42,7 +42,7 @@ export default function HomePage() {
   return (
     <>
       <Seo
-        title="EsenCiel, Véronique Carrié : prendre soin de son cerveau, à chaque âge de la vie"
+        title="By Esenciel, Véronique Carrié : prendre soin de son cerveau, à chaque âge de la vie"
         description={`${SITE.market}, dans l’Hérault, l’Aveyron et à distance. ${CREDENTIALS.certifications}.`}
         path="/"
       />

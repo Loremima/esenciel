@@ -2,7 +2,7 @@
 // quand un numéro, une adresse ou une mention légale change.
 
 export const SITE = {
-  name: 'EsenCiel',
+  name: 'By Esenciel',
   url: 'https://esenciel.net',
   owner: 'Véronique Carrié',
   tagline: 'Prendre soin de son cerveau, à chaque âge de la vie',

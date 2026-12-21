@@ -3,7 +3,7 @@
 //   RESEND_API_KEY  clé API Resend (obligatoire)
 //   CONTACT_TO      destinataire, par défaut esenciel.contact@gmail.com
 //   CONTACT_FROM    expéditeur sur un domaine vérifié dans Resend,
-//                   par défaut « Site EsenCiel <contact@esenciel.net> »
+//                   par défaut « Site By Esenciel <contact@esenciel.net> »
 
 declare const process: { env: Record<string, string | undefined> };
 
@@ -49,7 +49,7 @@ export async function POST(request: Request) {
     method: 'POST',
     headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      from: process.env.CONTACT_FROM || 'Site EsenCiel <contact@esenciel.net>',
+      from: process.env.CONTACT_FROM || 'Site By Esenciel <contact@esenciel.net>',
       to: [process.env.CONTACT_TO || 'esenciel.contact@gmail.com'],
       reply_to: email,
       subject: `Nouveau message du site : ${get('nom')}${get('structure') ? `, ${get('structure')}` : ''}`,

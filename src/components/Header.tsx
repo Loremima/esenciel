@@ -15,7 +15,7 @@ export function Logo({ light = false }: { light?: boolean }) {
         className="h-[39px] w-[44px]"
       />
       <span className="flex flex-col leading-none">
-        <span className={`font-heading text-[1.5rem] ${light ? 'text-cream' : 'text-ink'}`}>EsenCiel</span>
+        <span className={`font-heading text-[1.5rem] ${light ? 'text-cream' : 'text-ink'}`}>By Esenciel</span>
         <span className={`mt-1 text-[0.7rem] uppercase tracking-[0.2em] ${light ? 'text-cream/70' : 'text-ink-muted'}`}>Véronique Carrié</span>
       </span>
     </span>

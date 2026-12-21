@@ -54,7 +54,7 @@ export default function ContactPage() {
   return (
     <>
       <Seo
-        title="Contact et devis | Véronique Carrié, EsenCiel"
+        title="Contact et devis | Véronique Carrié, By Esenciel"
         description="Contactez Véronique Carrié pour une conférence, un atelier ou un cycle de prévention, ou pour une séance individuelle. Réponse sous 48 heures."
         path="/contact"
         jsonLd={[breadcrumbLd(crumbs)]}

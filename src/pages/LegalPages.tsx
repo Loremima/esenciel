@@ -15,7 +15,7 @@ function LegalLayout({ title, path, description, children }: { title: string; pa
   ];
   return (
     <>
-      <Seo title={`${title} | EsenCiel`} description={description} path={path} jsonLd={[breadcrumbLd(crumbs)]} />
+      <Seo title={`${title} | By Esenciel`} description={description} path={path} jsonLd={[breadcrumbLd(crumbs)]} />
       <PageHero crumbs={crumbs} title={title} lead={`Dernière mise à jour : ${LEGAL.updated}`} />
       <Section tone="white" className="!pt-10">
         <div className="mx-auto max-w-3xl space-y-10 text-ink-soft [&_a]:underline [&_a]:decoration-gold [&_a]:underline-offset-4 [&_h2]:mb-3 [&_h2]:font-heading [&_h2]:text-2xl [&_h2]:text-ink [&_li]:ml-5 [&_li]:list-disc [&_p+p]:mt-3 [&_ul]:mt-3 [&_ul]:space-y-1.5">
@@ -28,11 +28,11 @@ function LegalLayout({ title, path, description, children }: { title: string; pa
 
 export function MentionsLegalesPage() {
   return (
-    <LegalLayout title="Mentions légales" path="/mentions-legales" description="Mentions légales du site esenciel.net, édité par Véronique Carrié (EsenCiel).">
+    <LegalLayout title="Mentions légales" path="/mentions-legales" description="Mentions légales du site esenciel.net, édité par Véronique Carrié (By Esenciel).">
       <section>
         <h2>Éditrice du site</h2>
         <p>
-          {SITE.owner}, {LEGAL.status}, sous le nom commercial EsenCiel.
+          {SITE.owner}, {LEGAL.status}, sous le nom commercial By Esenciel.
           <br />
           SIRET : <Todo value={LEGAL.siret} hint="numéro SIRET" />
           <br />
@@ -53,7 +53,7 @@ export function MentionsLegalesPage() {
       <section>
         <h2>Activité</h2>
         <p>
-          EsenCiel propose des actions de prévention et d’éducation à la santé : conférences, ateliers, cycles de pleine conscience et accompagnements individuels. Ces interventions ne constituent ni des consultations médicales ou psychologiques, ni une psychothérapie, et ne remplacent pas un suivi par un professionnel de santé.
+          By Esenciel propose des actions de prévention et d’éducation à la santé : conférences, ateliers, cycles de pleine conscience et accompagnements individuels. Ces interventions ne constituent ni des consultations médicales ou psychologiques, ni une psychothérapie, et ne remplacent pas un suivi par un professionnel de santé.
         </p>
       </section>
       <section>
@@ -74,10 +74,10 @@ export function MentionsLegalesPage() {
 
 export function ConfidentialitePage() {
   return (
-    <LegalLayout title="Politique de confidentialité" path="/confidentialite" description="Comment EsenCiel traite les données personnelles transmises par le formulaire de contact et la réservation en ligne.">
+    <LegalLayout title="Politique de confidentialité" path="/confidentialite" description="Comment By Esenciel traite les données personnelles transmises par le formulaire de contact et la réservation en ligne.">
       <section>
         <h2>Responsable du traitement</h2>
-        <p>{SITE.owner} (EsenCiel), joignable à <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+        <p>{SITE.owner} (By Esenciel), joignable à <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
       </section>
       <section>
         <h2>Données collectées et finalité</h2>
@@ -96,7 +96,7 @@ export function ConfidentialitePage() {
         <h2>Destinataires et sous-traitants</h2>
         <ul>
           <li>{SITE.owner}, seule destinataire de vos messages.</li>
-          <li>{LEGAL.host.name} héberge le site, et Resend (Plus Five Five, Inc.) achemine les messages du formulaire jusqu’à la boîte e-mail d’EsenCiel. Leurs serveurs peuvent être situés hors de l’Union européenne ; les transferts sont encadrés par les clauses contractuelles types de la Commission européenne.</li>
+          <li>{LEGAL.host.name} héberge le site, et Resend (Plus Five Five, Inc.) achemine les messages du formulaire jusqu’à la boîte e-mail d’By Esenciel. Leurs serveurs peuvent être situés hors de l’Union européenne ; les transferts sont encadrés par les clauses contractuelles types de la Commission européenne.</li>
           <li>sutempo, service de réservation en ligne, si vous réservez une séance depuis le site. Sa propre politique de confidentialité s’applique alors.</li>
         </ul>
         <p>Vos données ne sont ni vendues ni utilisées à des fins publicitaires.</p>
@@ -117,11 +117,11 @@ export function ConfidentialitePage() {
 
 export function CgvPage() {
   return (
-    <LegalLayout title="Conditions générales de vente" path="/cgv" description="Conditions générales de vente des prestations EsenCiel : séances individuelles, cycles, conférences et ateliers pour les structures.">
+    <LegalLayout title="Conditions générales de vente" path="/cgv" description="Conditions générales de vente des prestations By Esenciel : séances individuelles, cycles, conférences et ateliers pour les structures.">
       <section>
         <h2>Objet</h2>
         <p>
-          Les présentes conditions s’appliquent aux prestations proposées par {SITE.owner} sous le nom EsenCiel : séances individuelles, cycles en groupe, ateliers, conférences et interventions pour les structures. Ces prestations relèvent de la prévention et de l’éducation à la santé ; elles ne constituent pas des soins.
+          Les présentes conditions s’appliquent aux prestations proposées par {SITE.owner} sous le nom By Esenciel : séances individuelles, cycles en groupe, ateliers, conférences et interventions pour les structures. Ces prestations relèvent de la prévention et de l’éducation à la santé ; elles ne constituent pas des soins.
         </p>
       </section>
       <section>

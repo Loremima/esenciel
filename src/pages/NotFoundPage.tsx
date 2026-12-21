@@ -4,7 +4,7 @@ import { Seo } from '../lib/head';
 export default function NotFoundPage() {
   return (
     <>
-      <Seo title="Page introuvable | EsenCiel" description="Cette page n’existe pas ou a été déplacée." path="/404" noindex />
+      <Seo title="Page introuvable | By Esenciel" description="Cette page n’existe pas ou a été déplacée." path="/404" noindex />
       <Section>
         <div className="mx-auto max-w-2xl py-10 text-center">
           <p className="eyebrow">Erreur 404</p>

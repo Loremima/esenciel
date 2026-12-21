@@ -56,7 +56,7 @@ function baseGraph() {
       {
         '@type': 'ProfessionalService',
         '@id': `${SITE.url}/#esenciel`,
-        name: 'EsenCiel',
+        name: 'By Esenciel',
         slogan: SITE.tagline,
         description:
           "Conférences, ateliers et cycles de prévention pour piloter son cerveau face aux changements de la vie, spécialisés dans l'avancée en âge : seniors, aidants et professionnels qui les accompagnent.",
@@ -89,7 +89,7 @@ export function headToHtml(d: HeadData): string {
     d.noindex ? '<meta name="robots" content="noindex" />' : `<link rel="canonical" href="${url}" />`,
     `<meta property="og:type" content="website" />`,
     `<meta property="og:locale" content="fr_FR" />`,
-    `<meta property="og:site_name" content="EsenCiel, Véronique Carrié" />`,
+    `<meta property="og:site_name" content="By Esenciel, Véronique Carrié" />`,
     `<meta property="og:title" content="${esc(d.title)}" />`,
     `<meta property="og:description" content="${esc(d.description)}" />`,
     `<meta property="og:url" content="${url}" />`,
