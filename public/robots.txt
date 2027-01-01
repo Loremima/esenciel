@@ -1,4 +1,4 @@
-# esenciel.net : tous les robots sont les bienvenus, y compris les assistants IA.
+# byesenciel.fr : tous les robots sont les bienvenus, y compris les assistants IA.
 User-agent: *
 Allow: /
 
@@ -29,4 +29,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://esenciel.net/sitemap.xml
+Sitemap: https://byesenciel.fr/sitemap.xml

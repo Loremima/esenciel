@@ -10,29 +10,29 @@ Approche en trois temps : comprendre (le fonctionnement de l'attention, de la m�
 
 Pour les CCAS, centres sociaux, résidences autonomie, EHPAD, SAAD, plateformes de répit, collectivités et financeurs de la prévention (CFPPA, CARSAT, MSA, Agirc-Arrco, contrats locaux de santé, ARS). Tarifs sur devis. Évaluation comprise : PSS-10, WEMWBS court, assiduité, satisfaction, bilan écrit.
 
-- [Offre structures et financeurs](https://esenciel.net/structures) : vue d'ensemble, déroulé d'une collaboration, financements
-- [Conférence « Quand mon cerveau n'en fait qu'à sa tête »](https://esenciel.net/conferences/quand-mon-cerveau-n-en-fait-qu-a-sa-tete) : le pilote automatique du cerveau, avec l'effet Stroop ; 1 h 30 à 2 h, 15 à 50 personnes
-- [Conférence « Qui pilote ma vie : ma conscience ou mes automatismes ? »](https://esenciel.net/conferences/qui-pilote-ma-vie) : repérer ses automatismes face au stress et choisir sa réponse ; 1 h 30 à 2 h
-- [Programme seniors « Bien vivre son avancée en âge »](https://esenciel.net/structures/seniors) : cycle MBCAS de 15 séances ou format CFPPA de 12 semaines, 5 à 12 personnes
-- [Programme aidants « Aider sans s'épuiser »](https://esenciel.net/structures/aidants) : 6 à 8 séances de 2 h pour les proches aidants
-- [Programme professionnels « Prendre soin de soi quand on prend soin des autres »](https://esenciel.net/structures/professionnels) : cycle de 6 séances ou journée en intra pour les équipes d'EHPAD et de SAAD
-- [Plaquette PDF](https://esenciel.net/docs/plaquette-esenciel-structures.pdf)
+- [Offre structures et financeurs](https://byesenciel.fr/structures) : vue d'ensemble, déroulé d'une collaboration, financements
+- [Conférence « Quand mon cerveau n'en fait qu'à sa tête »](https://byesenciel.fr/structures/quand-mon-cerveau-n-en-fait-qu-a-sa-tete) : le pilote automatique du cerveau, avec l'effet Stroop ; 1 h 30 à 2 h, 15 à 50 personnes
+- [Conférence « Qui pilote ma vie : ma conscience ou mes automatismes ? »](https://byesenciel.fr/structures/qui-pilote-ma-vie) : repérer ses automatismes face au stress et choisir sa réponse ; 1 h 30 à 2 h
+- [Programme seniors « Bien vivre son avancée en âge »](https://byesenciel.fr/structures/seniors) : cycle MBCAS de 15 séances ou format CFPPA de 12 semaines, 5 à 12 personnes
+- [Programme aidants « Aider sans s'épuiser »](https://byesenciel.fr/structures/aidants) : 6 à 8 séances de 2 h pour les proches aidants
+- [Programme professionnels « Prendre soin de soi quand on prend soin des autres »](https://byesenciel.fr/structures/professionnels) : cycle de 6 séances ou journée en intra pour les équipes d'EHPAD et de SAAD
+- [Plaquette PDF](https://byesenciel.fr/docs/plaquette-esenciel-structures.pdf)
 
 ## Particuliers
 
 Réservation en ligne sur https://esenciel.sutempo.com
 
-- [Gestion du stress par la pleine conscience](https://esenciel.net/particuliers/gestion-du-stress) : cycle inspiré du MBSR, 8 séances de 2 h 30, groupe de 5 à 10, 330 €
-- [Prévention de la rechute dépressive](https://esenciel.net/particuliers/prevention-rechute-depressive) : cycle MBCT, 8 séances de 2 h, après entretien préalable, 330 €
-- [Bien vivre son avancée en âge](https://esenciel.net/particuliers/bien-vivre-son-avancee-en-age) : cycle MBCAS, 15 séances sur 8 mois, 420 €
-- [Santé et vitalité](https://esenciel.net/particuliers/sante-et-vitalite) : accompagnement individuel en éducation à la santé, 90 € la première séance puis 60 €, présentiel ou visio
-- [Pleine conscience et présence attentive](https://esenciel.net/particuliers/pleine-conscience) : initiation individuelle, 90 € la première séance puis 60 €, présentiel ou visio
-- [Jeu du Tao santé et mieux-être](https://esenciel.net/particuliers/jeu-du-tao) : atelier de 4 à 5 h en groupe de 3 à 4, 70 € par personne
+- [Gestion du stress par la pleine conscience](https://byesenciel.fr/particuliers/gestion-du-stress) : cycle inspiré du MBSR, 8 séances de 2 h 30, groupe de 5 à 10, 330 €
+- [Prévention de la rechute dépressive](https://byesenciel.fr/particuliers/prevention-rechute-depressive) : cycle MBCT, 8 séances de 2 h, après entretien préalable, 330 €
+- [Bien vivre son avancée en âge](https://byesenciel.fr/particuliers/bien-vivre-son-avancee-en-age) : cycle MBCAS, 15 séances sur 8 mois, 420 €
+- [Santé et vitalité](https://byesenciel.fr/particuliers/sante-et-vitalite) : accompagnement individuel en éducation à la santé, 90 € la première séance puis 60 €, présentiel ou visio
+- [Pleine conscience et présence attentive](https://byesenciel.fr/particuliers/pleine-conscience) : initiation individuelle, 90 € la première séance puis 60 €, présentiel ou visio
+- [Jeu du Tao santé et mieux-être](https://byesenciel.fr/particuliers/jeu-du-tao) : atelier de 4 à 5 h en groupe de 3 à 4, 70 € par personne
 
 ## Contact
 
 - Téléphone : 06 25 13 72 50
 - E-mail : esenciel.contact@gmail.com
 - Zone : Hérault et Aveyron
-- [Formulaire de contact](https://esenciel.net/contact)
-- [Qui est Véronique Carrié](https://esenciel.net/qui-suis-je)
+- [Formulaire de contact](https://byesenciel.fr/contact)
+- [Qui est Véronique Carrié](https://byesenciel.fr/qui-suis-je)

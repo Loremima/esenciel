@@ -28,7 +28,7 @@ function LegalLayout({ title, path, description, children }: { title: string; pa
 
 export function MentionsLegalesPage() {
   return (
-    <LegalLayout title="Mentions légales" path="/mentions-legales" description="Mentions légales du site esenciel.net, édité par Véronique Carrié (By Esenciel).">
+    <LegalLayout title="Mentions légales" path="/mentions-legales" description="Mentions légales du site byesenciel.fr, édité par Véronique Carrié (By Esenciel).">
       <section>
         <h2>Éditrice du site</h2>
         <p>
