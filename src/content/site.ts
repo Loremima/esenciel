@@ -3,7 +3,7 @@
 
 export const SITE = {
   name: 'By Esenciel',
-  url: 'https://esenciel.net',
+  url: 'https://byesenciel.fr',
   owner: 'Véronique Carrié',
   tagline: 'Prendre soin de son cerveau, à chaque âge de la vie',
   // La phrase qui nomme le marché, sous le slogan.

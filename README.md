@@ -1,4 +1,4 @@
-# esenciel.net
+# byesenciel.fr
 
 Site d'EsenCiel, Véronique Carrié : React, Vite, TypeScript et Tailwind, prérendu en HTML statique au build.
 

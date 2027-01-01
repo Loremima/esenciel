@@ -8,7 +8,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
 const ssr = join(root, 'dist-ssr');
-const SITE_URL = 'https://esenciel.net';
+const SITE_URL = 'https://byesenciel.fr';
 
 const { render, STATIC_ROUTES } = await import(pathToFileURL(join(ssr, 'entry-server.js')).href);
 // Précharge les polices latines du haut de page (titres Fraunces, texte Inter).
